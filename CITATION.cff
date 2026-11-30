@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Latent symmetry sensing"
+type: software
+license: MIT
+authors:
+  - family-names: Dukov
+    given-names: David
+    affiliation: "Mathematics Institute, University of Warwick"
+preferred-citation:
+  type: article
+  title: "Target localization, identification and sensing using latent symmetries"
+  authors:
+    - family-names: Dukov
+      given-names: David
+      affiliation: "Mathematics Institute, University of Warwick"
+    - family-names: Röntgen
+      given-names: Malte
+      affiliation: "Eastern Institute for Advanced Study, Eastern Institute of Technology, Ningbo"
+    - family-names: Davies
+      given-names: Bryn
+      affiliation: "Mathematics Institute, University of Warwick"
+  year: 2026
+  doi: "10.48550/arXiv.2606.01421"
+  url: "https://arxiv.org/abs/2606.01421"
